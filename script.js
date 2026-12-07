@@ -40,7 +40,7 @@ function updateActive() {
 const toTop = $("#to-top");
 toTop.addEventListener("click", () => window.scrollTo({ top: 0 }));
 window.addEventListener("scroll", () => {
-    toTop.classList.toggle("show", window.scrollY > 600);
+    toTop.classList.toggle("show", window.scrollY > 300);
     updateActive();
 }, { passive: true });
 updateActive();
