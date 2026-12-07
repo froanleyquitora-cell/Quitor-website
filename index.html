@@ -4,89 +4,367 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Grass-fed, non-GMO fresh cow's milk from Bukidnon Milk Company in Maramag, Bukidnon.">
     <title>Bukidnon Milk Company</title>
-    <link rel="stylesheet" href="/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body id="home">
 
-    <!-- Header Section -->
     <header class="site-header">
-        <img class="header-photo" src="/images/header-bg.jpg"
+        <img class="header-photo" src="images/header-bg.jpg"
             alt="Bukidnon Milk Company milk bottles and jug on a wooden table with green mountains and cornfields behind">
-        <a class="brand" href="index.html">
-            <img src="/images/logo.png" alt="Bukidnon Milk Company logo: a cow's head above the company name">
+        <a class="brand" href="#home">
+            <img src="images/logo.png" alt="Bukidnon Milk Company logo: a cow's head above the company name">
         </a>
 
-        <!-- Navigation -->
         <nav class="main-nav" aria-label="Main menu">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="#">Our Milk</a></li>
-                <li><a href="#">Products</a></li>
-                <li><a href="#">Our Farm</a></li>
-                <li><a href="#">Where to Buy</a></li>
-                <li><a href="#">Wholesale</a></li>
-                <li><a href="#">FAQ &amp; Handling</a></li>
-                <li><a href="#">News</a></li>
-                <li><a href="#">Contact</a></li>
+            <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+            <ul id="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#our-milk">Our Milk</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#our-farm">Our Farm</a></li>
+                <li><a href="#where-to-buy">Where to Buy</a></li>
+                <li><a href="#wholesale">Wholesale</a></li>
+                <li><a href="#faq">FAQ &amp; Handling</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
 
-        <!-- Hero Section -->
         <section class="hero">
             <h1>Fresh Grass-Fed Milk from the Pastures of Bukidnon</h1>
             <p class="tagline">100% grass-fed, non-GMO, farm-fresh cow's milk from Mindanao's largest dairy farm,
                 delivered to your family and your business.</p>
-            <a class="btn" href="#">Find Where to Buy</a>
+            <a class="btn" href="#where-to-buy">Find Where to Buy</a>
             <a class="btn btn-outline" href="#order">Place an Order</a>
         </section>
 
-        <!-- About Section -->
         <section class="about">
             <h2>About Bukidnon Milk Company</h2>
             <p>Bukidnon Milk Company (BMC) raises about 2,000 cows on a 460-hectare grazing farm in Maramag, Bukidnon.
-                Our premium milk is sold through select Balai ni Fruitas, Landers, S & R, and SM outlets and supplies
+                Our premium milk is sold through select Balai ni Fruitas, Landers, S &amp; R, and SM outlets and
+                supplies
                 cafés, restaurants, bakeries, and retailers across the country.</p>
             <p>With sales and distribution points in Maramag, Cagayan de Oro, and Davao City, we are growing our reach
                 and getting ready for new dairy products like cheese and yogurt.</p>
         </section>
 
-        <!-- Highlights Section -->
         <section class="highlights">
             <h2>Highlights</h2>
             <div class="cards">
-                <article class="card">
+                <a class="card" href="#products">
                     <h3>Product Catalog</h3>
                     <p>Browse every BMC milk product with sizes, benefits, and storage tips, ready to grow as new
                         products arrive.</p>
-                </article>
-                <article class="card">
+                </a>
+                <a class="card" href="#where-to-buy">
                     <h3>Where to Buy</h3>
                     <p>Find the nearest retail outlet or regional office in Maramag, Cagayan de Oro, or Davao City.</p>
-                </article>
-                <article class="card">
+                </a>
+                <a class="card" href="#wholesale">
                     <h3>Wholesale Inquiry</h3>
                     <p>Cafés, restaurants, and retailers can tell us their business and volume needs and get the right
                         contact.</p>
-                </article>
-                <article class="card">
+                </a>
+                <a class="card" href="#our-farm">
                     <h3>Our Farm &amp; Quality</h3>
                     <p>See how our cows graze in Maramag and what makes our milk grass-fed and non-GMO.</p>
-                </article>
+                </a>
             </div>
         </section>
 
-        <!-- Order Placement Section -->
+        <!-- Our Milk -->
+        <section class="alt" id="our-milk">
+            <div class="panel">
+                <h2>Our Milk</h2>
+                <p class="lead">Fresh cow's milk from cows that graze on open pasture, bottled from our own farm.</p>
+                <div class="cards">
+                    <article class="card">
+                        <h3>Grass-fed</h3>
+                        <p>Our cows graze on the pastures of Maramag, Bukidnon.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Non-GMO</h3>
+                        <p>Our milk is non-GMO and comes from one farm we manage ourselves.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Pasteurized</h3>
+                        <p>Our bottles are labeled as pasteurized, premium fresh milk.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Farm-fresh</h3>
+                        <p>From our farm to select retail outlets and food businesses.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products -->
+        <section id="products">
+            <div class="panel">
+                <h2>Products</h2>
+                <p class="lead">Fresh milk in three sizes. Cheese and yogurt are coming later.</p>
+                <div class="cards">
+                    <article class="card">
+                        <span class="tag">Single serve</span>
+                        <h3>Fresh Milk - Small Bottle</h3>
+                        <p>A grab-and-go bottle for one person.</p>
+                        <ul>
+                            <li>Good for lunchboxes and travel</li>
+                            <li>Keep refrigerated</li>
+                        </ul>
+                        <button class="btn order-pick" type="button" data-product="small-bottle">Order this</button>
+                    </article>
+                    <article class="card">
+                        <span class="tag">Everyday</span>
+                        <h3>Fresh Milk - 1 Liter Bottle</h3>
+                        <p>The right size for a small household or a café's daily use.</p>
+                        <ul>
+                            <li>Fits most refrigerator doors</li>
+                            <li>Keep refrigerated</li>
+                        </ul>
+                        <button class="btn order-pick" type="button" data-product="1l-bottle">Order this</button>
+                    </article>
+                    <article class="card">
+                        <span class="tag">Family and business</span>
+                        <h3>Fresh Milk - Gallon Jug</h3>
+                        <p>The best value for big families, bakeries, and restaurants.</p>
+                        <ul>
+                            <li>Fewer deliveries for bulk use</li>
+                            <li>Keep refrigerated</li>
+                        </ul>
+                        <button class="btn order-pick" type="button" data-product="gallon-jug">Order this</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Farm -->
+        <section class="alt" id="our-farm">
+            <div class="panel">
+                <h2>Our Farm</h2>
+                <p class="lead">Our grazing farm in Maramag, Bukidnon is home to about 2,000 cows across 460 hectares.
+                </p>
+                <div class="cards">
+                    <article class="card">
+                        <h3>460 hectares</h3>
+                        <p>Open pasture where the herd grazes.</p>
+                    </article>
+                    <article class="card">
+                        <h3>About 2,000 cows</h3>
+                        <p>Mindanao's largest dairy farm.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Growing</h3>
+                        <p>We are preparing new dairy products like cheese and yogurt.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Where to Buy -->
+        <section id="where-to-buy">
+            <div class="panel">
+                <h2>Where to Buy</h2>
+                <p class="lead">Choose an area to see where BMC milk is available.</p>
+                <div class="filters" role="group" aria-label="Filter by area">
+                    <button type="button" data-filter="all" aria-pressed="true">All</button>
+                    <button type="button" data-filter="maramag" aria-pressed="false">Maramag</button>
+                    <button type="button" data-filter="cdo" aria-pressed="false">Cagayan de Oro</button>
+                    <button type="button" data-filter="davao" aria-pressed="false">Davao City</button>
+                </div>
+                <div class="cards">
+                    <article class="card" data-area="maramag">
+                        <h3>Maramag, Bukidnon</h3>
+                        <p>Farm, sales and distribution point.</p>
+                    </article>
+                    <article class="card" data-area="cdo">
+                        <h3>Cagayan de Oro</h3>
+                        <p>Regional sales and distribution point.</p>
+                    </article>
+                    <article class="card" data-area="davao">
+                        <h3>Davao City</h3>
+                        <p>Regional sales and distribution point.</p>
+                    </article>
+                    <article class="card" data-area="cdo davao">
+                        <h3>Select retail outlets</h3>
+                        <p>Balai ni Fruitas, Landers, S &amp; R, and SM. Stock varies by outlet.</p>
+                    </article>
+                </div>
+                <p class="lead" style="margin-top:24px">Not sure where to buy? <a href="#order">Place an order</a> and
+                    the nearest office will confirm.</p>
+            </div>
+        </section>
+
+        <!-- Wholesale -->
+        <section class="alt" id="wholesale">
+            <div class="panel" style="max-width:720px">
+                <h2>Wholesale</h2>
+                <p class="lead">Cafés, restaurants, bakeries, and retailers: tell us what you need.</p>
+                <form class="order-form" data-form="wholesale" novalidate>
+                    <fieldset>
+                        <legend>Business inquiry</legend>
+                        <label for="w-business">Business name</label>
+                        <input type="text" id="w-business" name="business" required>
+                        <span class="field-error">Enter your business name.</span>
+                        <label for="w-type">Business type</label>
+                        <select id="w-type" name="type" required>
+                            <option value="">Select one</option>
+                            <option>Café</option>
+                            <option>Restaurant</option>
+                            <option>Bakery</option>
+                            <option>Retailer</option>
+                            <option>Other</option>
+                        </select>
+                        <span class="field-error">Select a business type.</span>
+                        <label for="w-contact">Contact person</label>
+                        <input type="text" id="w-contact" name="contact" required>
+                        <span class="field-error">Enter a contact person.</span>
+                        <label for="w-phone">Mobile number</label>
+                        <input type="tel" id="w-phone" name="phone" placeholder="09XX XXX XXXX" required
+                            data-type="phone">
+                        <span class="field-error">Enter a valid mobile number, like 0917 123 4567.</span>
+                        <label for="w-volume">Estimated weekly volume</label>
+                        <input type="text" id="w-volume" name="volume" placeholder="e.g. 20 liters" required>
+                        <span class="field-error">Tell us your estimated volume.</span>
+                    </fieldset>
+                    <button type="submit" class="btn">Send inquiry</button>
+                    <p class="form-message" role="status" hidden></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq">
+            <div class="panel faq" style="max-width:780px">
+                <h2>FAQ &amp; Handling</h2>
+                <details>
+                    <summary>Is your milk grass-fed and non-GMO?</summary>
+                    <p>Yes. Our cows graze on our farm in Maramag, and our milk is non-GMO.</p>
+                </details>
+                <details>
+                    <summary>Where can I buy BMC milk?</summary>
+                    <p>At select Balai ni Fruitas, Landers, S &amp; R, and SM outlets, or order through this page.</p>
+                </details>
+                <details>
+                    <summary>How should I store the milk?</summary>
+                    <p>Keep it refrigerated and check the storage instructions on the bottle label.</p>
+                </details>
+                <details>
+                    <summary>Can I buy in bulk for my business?</summary>
+                    <p>Yes. Send a <a href="#wholesale">wholesale inquiry</a> with your estimated volume.</p>
+                </details>
+                <details>
+                    <summary>Do you deliver?</summary>
+                    <p>We deliver in Maramag, Cagayan de Oro, and Davao City. For other areas, we will check
+                        availability.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- News -->
+        <section class="alt" id="news">
+            <div class="panel">
+                <h2>News</h2>
+                <div class="cards">
+                    <article class="card">
+                        <p class="news-date">2026</p>
+                        <h3>New website</h3>
+                        <p>You can now browse our milk and send order requests online.</p>
+                    </article>
+                    <article class="card">
+                        <p class="news-date">Coming soon</p>
+                        <h3>Cheese and yogurt</h3>
+                        <p>We are getting ready to add new dairy products.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+            <div class="panel">
+                <h2>Contact</h2>
+                <p class="lead">Reach your nearest regional office, follow us online, or send a message below.</p>
+                <div class="contact-top">
+                    <img src="images/bmoo.webp" width="568" height="568" loading="lazy"
+                        alt="A black-and-white Holstein cow with a green ear tag standing on the Bukidnon Milk Company farm, green hills behind">
+                    <div class="contact-online">
+                        <h3>Find us online</h3>
+                        <p>Facebook: <a href="https://facebook.com/203147690036412?ref=embed_page" target="_blank"
+                                rel="noopener">Bukidnon Milk Company</a></p>
+                        <p>Instagram: @bukidnonmilkco</p>
+                        <p>Email: <a href="mailto:bukidnonmilkco@gmail.com">bukidnonmilkco@gmail.com</a></p>
+                    </div>
+                </div>
+                <div class="cards offices">
+                    <article class="card">
+                        <h3>Bukidnon Office</h3>
+                        <p><strong>Universal Harvester Dairy Farm Inc.</strong></p>
+                        <p>Smart: <a href="tel:+639178190496">(+63) 917-8190496</a></p>
+                        <p>B-Moo (BMC) Sales Office, UHDFI Maramag-Maradugao Road, San Miguel, Maramag, Bukidnon</p>
+                    </article>
+                    <article class="card">
+                        <h3>Cagayan de Oro Office</h3>
+                        <p><strong>Julieluck Inc.</strong></p>
+                        <p>Landline: <a href="tel:0888590032">088-8590032</a></p>
+                        <p>Globe: <a href="tel:+639560631484">0956-0631484</a></p>
+                        <p>21st Nazareth, Cagayan de Oro City (in front of South City Central School)</p>
+                    </article>
+                    <article class="card">
+                        <h3>Davao Office</h3>
+                        <p><strong>United Green Clovers Distribution Inc.</strong></p>
+                        <p>Landline: <a href="tel:0823216426">(082) 321-6426</a></p>
+                        <p>Mobile: <a href="tel:+639989900350">(+63) 998-9900350</a> / <a
+                                href="tel:+639989593276">0998-9593276</a></p>
+                        <p>YLS Bldg., Door #3, 726 Veloso St., Davao City</p>
+                    </article>
+                </div>
+                <form class="order-form contact-form" data-form="contact" novalidate>
+                    <fieldset>
+                        <legend>Message</legend>
+                        <label for="c-name">Full name</label>
+                        <input type="text" id="c-name" name="name" required>
+                        <span class="field-error">Enter your name.</span>
+                        <label for="c-office">Regional office</label>
+                        <select id="c-office" name="office" required>
+                            <option value="">Select an office</option>
+                            <option>Maramag, Bukidnon</option>
+                            <option>Cagayan de Oro</option>
+                            <option>Davao City</option>
+                        </select>
+                        <span class="field-error">Select an office.</span>
+                        <label for="c-email">Email address</label>
+                        <input type="email" id="c-email" name="email" required data-type="email">
+                        <span class="field-error">Enter a valid email address.</span>
+                        <label for="c-message">Message</label>
+                        <textarea id="c-message" name="message" rows="4" required></textarea>
+                        <span class="field-error">Write a message.</span>
+                    </fieldset>
+                    <button type="submit" class="btn">Send message</button>
+                    <p class="form-message" role="status" hidden></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- Order -->
         <section class="order" id="order">
             <h2>Place an Order</h2>
             <p class="order-intro">Fill in the form and our nearest regional office will confirm your order, delivery
                 schedule, and payment details.</p>
 
-            <form class="order-form" id="order-form" action="#" method="post">
+            <form class="order-form" id="order-form" data-form="order" novalidate>
                 <fieldset>
                     <legend>Your details</legend>
 
@@ -96,18 +374,25 @@
                         <option value="household">Household / individual</option>
                         <option value="business">Business (café, restaurant, bakery, retailer)</option>
                     </select>
+                    <span class="field-error">Select how you are ordering.</span>
 
                     <label for="full-name">Full name</label>
                     <input type="text" id="full-name" name="full_name" required>
+                    <span class="field-error">Enter your full name.</span>
 
-                    <label for="business-name">Business name (if applicable)</label>
-                    <input type="text" id="business-name" name="business_name">
+                    <div id="business-wrap" class="hidden-field" hidden>
+                        <label for="business-name">Business name</label>
+                        <input type="text" id="business-name" name="business_name">
+                        <span class="field-error">Enter your business name.</span>
+                    </div>
 
                     <label for="phone">Mobile number</label>
-                    <input type="tel" id="phone" name="phone" placeholder="09XX XXX XXXX" required>
+                    <input type="tel" id="phone" name="phone" placeholder="09XX XXX XXXX" required data-type="phone">
+                    <span class="field-error">Enter a valid mobile number, like 0917 123 4567.</span>
 
-                    <label for="email">Email address</label>
-                    <input type="email" id="email" name="email">
+                    <label for="email">Email address (optional)</label>
+                    <input type="email" id="email" name="email" data-type="email">
+                    <span class="field-error">Enter a valid email address.</span>
                 </fieldset>
 
                 <fieldset>
@@ -120,9 +405,11 @@
                         <option value="1l-bottle">Fresh Milk - 1 Liter Bottle</option>
                         <option value="gallon-jug">Fresh Milk - Gallon Jug</option>
                     </select>
+                    <span class="field-error">Select a product.</span>
 
                     <label for="quantity">Quantity</label>
-                    <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+                    <input type="number" id="quantity" name="quantity" min="1" max="999" value="1" required>
+                    <span class="field-error">Enter a quantity from 1 to 999.</span>
 
                     <label for="region">Delivery area</label>
                     <select id="region" name="region" required>
@@ -132,42 +419,40 @@
                         <option value="davao">Davao City</option>
                         <option value="other">Other (we will check availability)</option>
                     </select>
+                    <span class="field-error">Select a delivery area.</span>
 
                     <label for="address">Delivery address</label>
                     <textarea id="address" name="address" rows="3" required></textarea>
+                    <span class="field-error">Enter your delivery address.</span>
 
                     <label for="delivery-date">Preferred delivery date</label>
                     <input type="date" id="delivery-date" name="delivery_date">
+                    <span class="field-error">Pick today or a later date.</span>
 
                     <label for="notes">Notes or estimated volume (for bulk orders)</label>
                     <textarea id="notes" name="notes" rows="3"></textarea>
                 </fieldset>
 
+                <p class="order-summary" id="order-summary" aria-live="polite">Choose a product to see your order
+                    summary.</p>
                 <button type="submit" class="btn">Submit Order</button>
-                <p class="form-message" id="form-message" role="status" hidden>Thank you! Your order request has been
-                    received. We will contact you to confirm.</p>
+                <p class="form-message" id="form-message" role="status" hidden></p>
             </form>
         </section>
 
     </main>
 
-    <!-- Footer Section -->
     <footer class="site-footer">
-        <p><strong>Bukidnon Milk Company</strong> &middot; Maramag, Bukidnon &middot; Cagayan de Oro &middot; Davao City
-        </p>
-        <p>Contact: Use the Contact page to reach your nearest regional office.</p>
-        <p>&copy; 2026 Bukidnon Milk Company. Website developed by Froanley Quitor.</p>
+        <p><strong>Bukidnon Milk Company</strong> - Maramag, Bukidnon - Cagayan de Oro - Davao City</p>
+        <p>Contact: <a href="mailto:bukidnonmilkco@gmail.com" style="color:#E3A72F">bukidnonmilkco@gmail.com</a> - <a
+                href="https://facebook.com/203147690036412?ref=embed_page" target="_blank" rel="noopener"
+                style="color:#E3A72F">Facebook</a> - <a href="#contact" style="color:#E3A72F">Regional offices</a></p>
+        <p>&copy; <span id="year">2026</span> Bukidnon Milk Company. Website developed by Froanley Quitor.</p>
     </footer>
 
-    <!-- Order form confirmation (demo only: no server yet) -->
-    <script>
-        document.getElementById("order-form").addEventListener("submit", function (event) {
-            event.preventDefault();
-            document.getElementById("form-message").hidden = false;
-            this.reset();
-        });
-    </script>
+    <button class="to-top" id="to-top" type="button" aria-label="Back to top">&uarr;</button>
 
+    <script src="js/script.js"></script>
 </body>
 
 </html>
