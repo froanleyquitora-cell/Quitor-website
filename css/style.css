@@ -604,3 +604,18 @@ a.card {
     max-width: 720px;
     margin: 32px auto 0;
 }
+
+/* Back to top: easier to see */
+.to-top {
+    width: auto;
+    height: auto;
+    padding: 12px 18px;
+    border-radius: 999px;
+    border: 2px solid #E3A72F;
+    font: 600 .95rem "Open Sans", sans-serif;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, .3);
+}
+
+.to-top:hover {
+    background: #3F7D3A;
+}
