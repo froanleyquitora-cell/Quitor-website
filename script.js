@@ -1,5 +1,10 @@
 "use strict";
 
+/* Lets the CSS hide sections for the scroll animation. If this file fails to load,
+   nothing is hidden and the page still shows everything. */
+document.documentElement.classList.add("js");
+
+
 /* Set this to a form service URL (e.g. Formspree) to really send forms.
    While it is empty, submissions are saved in this browser only (demo mode). */
 const FORM_ENDPOINT = "";
@@ -7,17 +12,17 @@ const FORM_ENDPOINT = "";
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 
-/* ---------- Mobile menu ---------- */
-const navToggle = $("#nav-toggle");
+/* ---------- Mobile menu ----------
+   The open/close itself is done in CSS with a hidden checkbox, so it works even
+   if this script fails. JavaScript only adds the extras below. */
+const navCheck = $("#nav-check");
 const navList = $("#nav-list");
-function setMenu(open) {
-    navList.classList.toggle("open", open);
-    navToggle.setAttribute("aria-expanded", String(open));
-    navToggle.textContent = open ? "Close menu" : "Menu";
-}
-navToggle.addEventListener("click", () => setMenu(!navList.classList.contains("open")));
-$$("a", navList).forEach(a => a.addEventListener("click", () => setMenu(false)));
-document.addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+const closeMenu = () => { navCheck.checked = false; };
+$$("a", navList).forEach(a => a.addEventListener("click", closeMenu));
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeMenu(); });
+document.addEventListener("click", e => {          // tap outside the menu closes it
+    if (!e.target.closest(".main-nav")) closeMenu();
+});
 
 /* ---------- Highlight current section in the menu ---------- */
 const navLinks = $$("a", navList);
@@ -186,6 +191,17 @@ $$("form[data-form]").forEach(form => {
         }
     });
 });
+
+/* ---------- Scroll animation: sections slide up when they enter the screen ---------- */
+const revealEls = $$(".about, .highlights, .panel, .order");
+if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((entries, obs) => {
+        entries.forEach(en => {
+            if (en.isIntersecting) { en.target.classList.add("in"); obs.unobserve(en.target); }
+        });
+    }, { threshold: 0.08 });
+    revealEls.forEach(el => { el.classList.add("reveal"); io.observe(el); });
+}
 
 /* ---------- Footer year ---------- */
 $("#year").textContent = new Date().getFullYear();
